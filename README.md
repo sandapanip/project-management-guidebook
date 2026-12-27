@@ -44,7 +44,7 @@ As part of the project team, my individual contributions included:
 
 ## Live Website
 
-[View The Project Manager's Compass](https://shashikapri.github.io/)
+[View The Project Manager's Compass](https://sandapanip.github.io/project-management-guidebook/)
 
 ## Acknowledgement
 
