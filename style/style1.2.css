@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+@import url('./common-chapter-base.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f7fc;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.5;
+    color: #1e293b;
+    padding: 2rem 1rem;
+}
+
+.us2-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 2rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    padding: 2rem 2.5rem;
+}
+
+.us2-hero {
+    background: linear-gradient(135deg, #0b2b4e 0%, #123b6e 100%);
+    border-radius: 2rem 2rem 1rem 1rem;
+    padding: 2.5rem 2rem;
+    margin-bottom: 2rem;
+    color: #ffffff;
+}
+
+.us2-hero-content {
+    max-width: 800px;
+}
+
+.us2-chapter-badge {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0.3rem 1rem;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.us2-chapter-badge i {
+    margin-right: 0.5rem;
+}
+
+.us2-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.us2-title-highlight {
+    color: #ffd966;
+    border-bottom: 3px solid #ffb347;
+}
+
+.us2-meta {
+    display: flex;
+    gap: 1rem;
+}
+
+.us2-code-badge {
+    background: #1e4a7a;
+    padding: 0.3rem 1rem;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+}
+
+.us2-code-badge i {
+    margin-right: 0.4rem;
+}
+
+.us2-intro-card {
+    background: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 16px;
+    padding: 1.2rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    box-shadow: 0 6px 20px rgba(22, 60, 96, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.intro-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e1f4ff, #d6ecff);
+    color: #0b547e;
+    display: grid;
+    place-items: center;
+    font-size: 1.4rem;
+}
+
+.intro-content h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.25rem;
+    color: #0e3f61;
+    margin-bottom: 0.35rem;
+}
+
+.intro-content p {
+    margin-bottom: 0.5rem;
+}
+
+.us2-section-title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: #0e3f61;
+    padding: 0.1rem 0.15rem;
+    margin: 1.25rem 0 0.9rem;
+}
+
+.us2-section-title i {
+    color: #1a8ec3;
+}
+
+.us2-section-title h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.2rem;
+}
+
+.us2-audience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin-bottom: 1.25rem;
+}
+
+.audience-card {
+    background: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 6px 16px rgba(18, 62, 96, 0.06);
+}
+
+.audience-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #e8f7ff, #d8eeff);
+    color: #1472a4;
+    display: grid;
+    place-items: center;
+    margin-bottom: 0.55rem;
+}
+
+.audience-card h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    color: #0e3f61;
+    margin-bottom: 0.35rem;
+}
+
+.audience-card p {
+    font-size: 0.95rem;
+    color: #304a63;
+}
+
+.us2-two-columns {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 0.9rem;
+    margin-bottom: 1.25rem;
+}
+
+.secondary-readers-card,
+.how-to-use-card {
+    background: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 6px 16px rgba(18, 62, 96, 0.06);
+}
+
+.secondary-readers-card h3,
+.how-to-use-card h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.02rem;
+    color: #0e3f61;
+    margin-bottom: 0.45rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.secondary-readers-card ul,
+.how-to-use-card ol {
+    margin-left: 1.2rem;
+    display: grid;
+    gap: 0.35rem;
+}
+
+.us2-closing-note {
+    background: linear-gradient(135deg, #f0fbff, #e9f3ff);
+    border: 1px solid #cfe5f6;
+    border-radius: 14px;
+    padding: 0.95rem 1rem;
+    display: flex;
+    gap: 0.65rem;
+    align-items: flex-start;
+    color: #1e4e73;
+    margin-bottom: 1.25rem;
+}
+
+.us2-closing-note i {
+    margin-top: 0.1rem;
+}
+
+.us2-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+    margin-top: 0.6rem;
+}
+
+.us2-nav-btn {
+    flex: 1;
+    text-decoration: none;
+    background: #ffffff;
+    border: 1px solid #dbe7f2;
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    color: #1e4e73;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(18, 62, 96, 0.08);
+}
+
+.us2-nav-btn:hover {
+    background: #f0f8ff;
+    border-color: #c3deef;
+    color: #163f60;
+    transform: translateY(-1px);
+}
+
+.us2-nav-btn.next {
+    justify-content: flex-end;
+}
+
+.us2-nav-btn.prev {
+    justify-content: flex-start;
+}
+
+@media (max-width: 900px) {
+    .us2-audience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .us2-two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .us2-intro-card {
+        grid-template-columns: 1fr;
+    }
+
+    .us2-navigation {
+        flex-direction: column;
+    }
+
+    .us2-nav-btn.next,
+    .us2-nav-btn.prev {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 1rem 0.65rem;
+    }
+
+    .us2-container {
+        padding: 1.5rem;
+    }
+
+    .us2-hero {
+        padding: 2rem 1.25rem;
+    }
+
+    .us2-title {
+        font-size: 2rem;
+    }
+
+    .audience-card,
+    .secondary-readers-card,
+    .how-to-use-card,
+    .us2-intro-card {
+        padding: 0.85rem;
+    }
+}
